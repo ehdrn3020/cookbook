@@ -2,6 +2,7 @@
 
 | 문서 | 작성일 |
 | --- | --- |
+| [Savepoint 복구 시 State 유지와 초기화](savepoint-restore-state-retention-and-initialization.md) | 2026-11-22 |
 | [State CRUD Example](state-crud-example.md) | 2026-08-25 |
 | [Flink Architecture](flink-architecture.md) | 2026-08-25 |
 | [Flink UI Metrics](flink-ui-metrics.md) | 2026-08-17 |
