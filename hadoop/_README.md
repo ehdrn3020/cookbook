@@ -2,6 +2,7 @@
 
 | 문서 | 작성일 |
 | --- | --- |
+| [JBOD 디스크 고장과 HDFS 재복제](jbod-disk-failure-and-re-replication.md) | 2026-12-02 |
 | [Journal Node 추가](add-journal-node.md) | 2026-07-16 |
 | [DataNode 종료 방법](datanode-shutdown-methods.md) | 2026-07-08 |
 | [Hadoop Disk I/O 부하](hadoop-disk-io-load.md) | 2026-06-11 |
