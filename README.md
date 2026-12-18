@@ -27,7 +27,7 @@
 | 기술 | 문서 수 | 목차 |
 | --- | ---: | --- |
 | ClickHouse | 23 | [clickhouse/_README.md](clickhouse/_README.md) |
-| Spark | 8 | [spark/_README.md](spark/_README.md) |
+| Spark | 12 | [spark/_README.md](spark/_README.md) |
 
 ### Platform
 

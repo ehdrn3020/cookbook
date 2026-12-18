@@ -77,11 +77,21 @@ Dead 판정 = 2 × dfs.namenode.heartbeat.recheck-interval (5분)
 | DiskChecker | 실제 검사 — 디렉터리 존재·권한, 작은 파일 쓰기/읽기 |
 | FsDatasetImpl | 고장 볼륨 제거, 그 블록을 목록에서 삭제 |
 
+StorageLocationChecker와 DatasetVolumeChecker는 **언제 검사할지**를 정하고, 실제 검사는 둘 다 **DiskChecker**를 불러 수행한다.
+
+```
+기동 시 ──▶ StorageLocationChecker ─┐
+                                    ├─▶ DiskChecker (실제 검사: 디렉터리 존재·권한, 파일 쓰기/읽기)
+운영 중 ──▶ DatasetVolumeChecker ───┘
+```
+
 | 시점 | 내용 |
 | --- | --- |
 | ① 기동 시 | 모든 디스크 검사. 고장 수가 허용치를 넘으면 DataNode가 뜨지 않음 |
 | ② 운영 중 I/O 오류 (주 경로) | 블록 쓰기(BlockReceiver)·읽기(BlockSender) 예외 → 해당 볼륨 검사 요청 |
 | ③ 간접 발견 | Block Scanner(3주 주기 체크섬 검증), Directory Scanner(6시간 주기 디스크↔메모리 비교) |
+
+②는 **고정 주기가 없다.** 타이머로 N분마다 도는 구조가 아니라, I/O 오류가 날 때 그때그때 요청받아 검사한다 (on-demand). 그래서 거의 안 쓰는 디스크는 트리거가 안 걸려 ③으로만 발견된다.
 
 ②의 안전장치:
 
