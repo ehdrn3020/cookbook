@@ -2,6 +2,7 @@
 
 | 문서 | 작성일 |
 | --- | --- |
+| [Kafka Consumer Configuration](consumer-configuration.md) | 2026-12-27 |
 | [Kafka Consumer Rebalancing](consumer-rebalancing.md) | 2026-12-27 |
 | [Kafka Producer Quota & Throttling](producer-quota-and-throttling.md) | 2026-12-26 |
 | [Kafka Producer 전송 최적화](producer-send-optimization.md) | 2026-12-26 |
