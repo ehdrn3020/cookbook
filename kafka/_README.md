@@ -2,6 +2,7 @@
 
 | 문서 | 작성일 |
 | --- | --- |
+| [Kafka Consumer Offset & Commit / Replay](consumer-offset-commit-and-replay.md) | 2026-12-27 |
 | [Kafka Consumer Configuration](consumer-configuration.md) | 2026-12-27 |
 | [Kafka Consumer Rebalancing](consumer-rebalancing.md) | 2026-12-27 |
 | [Kafka Producer Quota & Throttling](producer-quota-and-throttling.md) | 2026-12-26 |
