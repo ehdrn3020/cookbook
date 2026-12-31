@@ -77,6 +77,10 @@ Broker 중심의 점진적 리밸런싱 방식으로 변경되었다.
 
 특정 Consumer(Leader)에 대한 의존을 제거해 더 빠르고 안정적인 리밸런싱을 제공한다.
 
+<img src="images/group-coordinator-architecture.png" alt="Classic Protocol 기준 Group Coordinator와 Consumer 구조" width="680" />
+
+위 그림은 Classic Protocol 기준이다. (Consumer A가 Group Leader)
+
 <img src="images/consumer-rebalance-protocol.png" alt="Classic Protocol vs New Consumer Protocol 흐름 비교" width="820" />
 
 - **Classic Protocol**: Group Coordinator가 멤버 정보를 Consumer Leader에게
